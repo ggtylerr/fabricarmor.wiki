@@ -4,4 +4,6 @@ How to make Fabric:
 
 Make armor the same way you'd make other armor sets.
 
-Also, you can right click fabric for a sound effect (left in from the tutorial stuff) ;)
+Armor durability is the same as chainmail armor.
+
+Oh, also, you can right click fabric for a sound effect (left in from the tutorial stuff) ;)
